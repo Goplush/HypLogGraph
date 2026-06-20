@@ -1,0 +1,5 @@
+group,best_run_id,best_test_ap,best_test_roc_auc,num_runs
+main,main_poincare_learnable_c1,0.9987545213592384,0.9998808705612829,3
+c_init,cinit_2,0.9989616856992352,0.9998991981672394,5
+dim,dim_128,0.9984511513184487,0.9998487972508591,4
+contamination,contam_0p1,1.0,1.0,5

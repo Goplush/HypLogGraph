@@ -1,0 +1,6 @@
+series,x,y,x_label,y_label
+test_ap,0.1,0.9894868435167956,c_init,test AP
+test_ap,0.5,0.9973469173832945,c_init,test AP
+test_ap,1.0,0.9978355416246015,c_init,test AP
+test_ap,2.0,0.9960768071201315,c_init,test AP
+test_ap,5.0,0.9966889287394022,c_init,test AP

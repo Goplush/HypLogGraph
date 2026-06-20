@@ -1,0 +1,6 @@
+series,x,y,x_label,y_label
+contam_0p0,1.0,82.87127136230468,epoch,train loss
+contam_0p01,1.0,66.4012255859375,epoch,train loss
+contam_0p03,1.0,39.67965850830078,epoch,train loss
+contam_0p05,1.0,113.5767564039964,epoch,train loss
+contam_0p1,1.0,82.99878155743635,epoch,train loss

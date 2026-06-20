@@ -1,0 +1,4 @@
+group,best_run_id,best_test_ap,best_test_roc_auc,num_runs
+c_init,cinit_learnable_0p1,0.8333333333333333,0.9583333333333334,10
+dim,dim_128,0.75,0.875,4
+contamination,contam_0p1,1.0,1.0,5

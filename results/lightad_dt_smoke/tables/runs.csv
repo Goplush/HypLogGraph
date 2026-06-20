@@ -1,0 +1,3 @@
+run_id,group,head,hidden_dim,c_init,contamination,epochs,batch_size,layers,encoder_lr,curvature_lr,weight_decay,curvature_gamma,best_epoch,final_c,threshold,train_size,val_size,test_size,val_roc_auc,val_ap,val_f1,val_precision,val_recall,test_roc_auc,test_ap,test_f1,test_precision,test_recall,train_time,infer_time,feature_dim,source_rows,split_id
+lightad_dt_hdfs10m_mean,lightad_dt,decision_tree,,,,,,,,,,,,,0.5,814.0,,204.0,,,,,,0.39814814814814814,0.0264665099174052,0.0,0.0,0.0,0.007951021194458008,0.0010213851928710938,15.0,10000.0,mean
+lightad_dt_hdfs10m_split0,lightad_dt,decision_tree,,,,1.0,,,,,,,1.0,,0.5,814.0,,204.0,,,,,,0.39814814814814814,0.0264665099174052,0.0,0.0,0.0,0.007951021194458008,0.0010213851928710938,15.0,10000.0,0

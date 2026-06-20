@@ -1,0 +1,2 @@
+run_id,group,head,hidden_dim,c_init,contamination,epoch,train_loss,curvature,val_roc_auc,val_ap,val_f1,test_roc_auc,test_ap,test_f1,threshold
+lightad_dt_hdfs10m_split0,lightad_dt,decision_tree,,,,1,,,,,,0.39814814814814814,0.0264665099174052,0.0,0.5

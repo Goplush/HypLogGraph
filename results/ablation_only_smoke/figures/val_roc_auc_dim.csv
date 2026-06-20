@@ -1,0 +1,5 @@
+series,x,y,x_label,y_label
+dim_32,1.0,0.15,epoch,validation ROC-AUC
+dim_64,1.0,0.55,epoch,validation ROC-AUC
+dim_128,1.0,0.6499999999999999,epoch,validation ROC-AUC
+dim_256,1.0,0.55,epoch,validation ROC-AUC

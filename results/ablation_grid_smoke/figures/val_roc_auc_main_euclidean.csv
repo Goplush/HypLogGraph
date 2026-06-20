@@ -1,0 +1,2 @@
+series,x,y,x_label,y_label
+main_euclidean,1.0,0.7,epoch,validation ROC-AUC

@@ -1,0 +1,11 @@
+series,x,y,x_label,y_label
+cinit_fixed_0p1,1.0,0.6428571428571428,epoch,validation AP
+cinit_learnable_0p1,1.0,0.6428571428571428,epoch,validation AP
+cinit_fixed_0p5,1.0,0.7,epoch,validation AP
+cinit_learnable_0p5,1.0,0.3666666666666667,epoch,validation AP
+cinit_fixed_1,1.0,0.8333333333333333,epoch,validation AP
+cinit_learnable_1,1.0,0.39285714285714285,epoch,validation AP
+cinit_fixed_2,1.0,0.6428571428571428,epoch,validation AP
+cinit_learnable_2,1.0,0.8333333333333333,epoch,validation AP
+cinit_fixed_5,1.0,0.6428571428571428,epoch,validation AP
+cinit_learnable_5,1.0,0.6666666666666666,epoch,validation AP

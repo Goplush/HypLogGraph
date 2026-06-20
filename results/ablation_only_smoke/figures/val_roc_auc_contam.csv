@@ -1,0 +1,6 @@
+series,x,y,x_label,y_label
+contam_0p0,1.0,0.55,epoch,validation ROC-AUC
+contam_0p01,1.0,0.45,epoch,validation ROC-AUC
+contam_0p03,1.0,0.7,epoch,validation ROC-AUC
+contam_0p05,1.0,0.0,epoch,validation ROC-AUC
+contam_0p1,1.0,0.5,epoch,validation ROC-AUC

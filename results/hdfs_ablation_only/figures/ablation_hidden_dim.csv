@@ -1,0 +1,5 @@
+series,x,y,x_label,y_label
+test_ap,32.0,0.9918978493896009,hidden_dim,test AP
+test_ap,64.0,0.998292364041051,hidden_dim,test AP
+test_ap,128.0,0.9973775043693031,hidden_dim,test AP
+test_ap,256.0,0.9981815107087456,hidden_dim,test AP

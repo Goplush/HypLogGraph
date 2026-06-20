@@ -1,0 +1,5 @@
+series,x,y,x_label,y_label
+lightad_dt_hdfs10m_split0,1.0,0.5,epoch,validation ROC-AUC
+lightad_dt_hdfs10m_split0,2.0,0.5,epoch,validation ROC-AUC
+lightad_dt_hdfs10m_split0,3.0,0.4934210526315789,epoch,validation ROC-AUC
+lightad_dt_hdfs10m_split0,4.0,0.6940789473684211,epoch,validation ROC-AUC

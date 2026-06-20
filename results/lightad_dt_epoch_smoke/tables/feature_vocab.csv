@@ -1,0 +1,16 @@
+feature_index,event_template
+0,Receiving block <*> src: <*> dest: <*>
+1,BLOCK* NameSystem.allocateBlock: <*> <*>
+2,PacketResponder <*> for block <*> <*>
+3,Received block <*> of size <*> from <*>
+4,BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to <*> size <*>
+5,Received block <*> src: <*> dest: <*> of size <*>
+6,<*>Transmitted block <*> to <*>
+7,"<*> Starting thread to transfer block <*> to <*>, <*>"
+8,BLOCK* ask <*> to replicate <*> to datanode(s) <*> <*>
+9,<*> Served block <*> to <*>
+10,BLOCK* ask <*> to replicate <*> to datanode(s) <*>
+11,<*> Starting thread to transfer block <*> to <*>
+12,Verification succeeded for <*>
+13,writeBlock <*> received exception <*>
+14,PacketResponder <*> <*> Exception java.io.EOFException

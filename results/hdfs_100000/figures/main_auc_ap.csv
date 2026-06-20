@@ -1,0 +1,4 @@
+run_id,group,head,hidden_dim,c_init,contamination,test_roc_auc,test_ap
+main_euclidean,main,euclidean,128,,0.0,0.9962807331042383,0.9664399524961651
+main_poincare_fixed_c1,main,hyp_fixed,128,1.0,0.0,0.9997678350515463,0.9974700319234989
+main_poincare_learnable_c1,main,hyp_learnable,128,1.0,0.0,0.999761649484536,0.997324646768227

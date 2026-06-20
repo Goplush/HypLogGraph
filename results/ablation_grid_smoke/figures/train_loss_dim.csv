@@ -1,0 +1,5 @@
+series,x,y,x_label,y_label
+dim_32,1.0,2.9140810775756836,epoch,train loss
+dim_64,1.0,46.776120300292966,epoch,train loss
+dim_128,1.0,83.72248840332031,epoch,train loss
+dim_256,1.0,141.4798077392578,epoch,train loss

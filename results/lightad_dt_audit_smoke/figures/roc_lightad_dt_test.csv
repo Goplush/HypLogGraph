@@ -1,0 +1,3 @@
+series,x,y,x_label,y_label
+lightad_dt_hdfs10m_split0,0.0,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0,1.0,1.0,FPR,TPR

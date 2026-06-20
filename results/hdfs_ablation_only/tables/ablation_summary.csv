@@ -1,0 +1,4 @@
+group,best_run_id,best_test_ap,best_test_roc_auc,num_runs
+c_init,cinit_fixed_2,0.9982729740428707,0.9998389919816724,10
+dim,dim_64,0.998292364041051,0.9998401374570447,4
+contamination,contam_0p0,0.9973138041733433,0.999773883161512,5

@@ -1,0 +1,6 @@
+series,x,y,x_label,y_label
+contam_0p0,1.0,0.41666666666666663,epoch,validation AP
+contam_0p01,1.0,0.39285714285714285,epoch,validation AP
+contam_0p03,1.0,0.7,epoch,validation AP
+contam_0p05,1.0,0.16666666666666666,epoch,validation AP
+contam_0p1,1.0,0.25,epoch,validation AP

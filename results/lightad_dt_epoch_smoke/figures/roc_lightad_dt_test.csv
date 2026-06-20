@@ -1,0 +1,7 @@
+series,x,y,x_label,y_label
+lightad_dt_hdfs10m_split0,0.0,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0,0.005050505050505051,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0,0.015151515151515152,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0,0.5656565656565656,0.3333333333333333,FPR,TPR
+lightad_dt_hdfs10m_split0,0.9696969696969697,1.0,FPR,TPR
+lightad_dt_hdfs10m_split0,1.0,1.0,FPR,TPR

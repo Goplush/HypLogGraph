@@ -1,0 +1,2 @@
+run_id,split_id,train_size,train_normal,train_anomaly,val_size,val_normal,val_anomaly,test_size,test_normal,test_anomaly,train_val_overlap,train_test_overlap,val_test_overlap
+lightad_dt_hdfs10m_split0,0,661,645,16,153,152,1,204,198,6,0,0,0

@@ -1,0 +1,12 @@
+series,x,y,x_label,y_label
+lightad_dt_hdfs10m_split0_epoch1,0.0,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch1,1.0,1.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch2,0.0,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch2,1.0,1.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch3,0.0,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch3,0.013157894736842105,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch3,1.0,1.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch4,0.0,0.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch4,0.6118421052631579,1.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch4,0.9868421052631579,1.0,FPR,TPR
+lightad_dt_hdfs10m_split0_epoch4,1.0,1.0,FPR,TPR

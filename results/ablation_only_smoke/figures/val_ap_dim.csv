@@ -1,0 +1,5 @@
+series,x,y,x_label,y_label
+dim_32,1.0,0.24285714285714285,epoch,validation AP
+dim_64,1.0,0.6428571428571428,epoch,validation AP
+dim_128,1.0,0.41666666666666663,epoch,validation AP
+dim_256,1.0,0.41666666666666663,epoch,validation AP

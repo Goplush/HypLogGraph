@@ -1,0 +1,6 @@
+series,x,y,x_label,y_label
+test_ap,0.0,0.6666666666666666,contamination,test AP
+test_ap,0.01,0.6428571428571428,contamination,test AP
+test_ap,0.03,0.6428571428571428,contamination,test AP
+test_ap,0.05,0.6666666666666666,contamination,test AP
+test_ap,0.1,1.0,contamination,test AP

@@ -1,0 +1,4 @@
+run_id,train_size,train_normal,train_anomaly,val_size,val_normal,val_anomaly,test_size,test_normal,test_anomaly,train_val_overlap,train_test_overlap,val_test_overlap
+main_euclidean,5406,5406,0,1808,1158,650,1809,1159,650,0,0,0
+main_poincare_fixed_c1,5406,5406,0,1808,1158,650,1809,1159,650,0,0,0
+main_poincare_learnable_c1,5406,5406,0,1808,1158,650,1809,1159,650,0,0,0

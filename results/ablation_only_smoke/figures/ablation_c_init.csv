@@ -1,0 +1,11 @@
+series,x,y,x_label,y_label
+fixed curvature,0.1,0.75,c_init,test AP
+fixed curvature,0.5,0.6428571428571428,c_init,test AP
+fixed curvature,1.0,0.75,c_init,test AP
+fixed curvature,2.0,0.7,c_init,test AP
+fixed curvature,5.0,0.75,c_init,test AP
+learnable curvature,0.1,0.8333333333333333,c_init,test AP
+learnable curvature,0.5,0.6428571428571428,c_init,test AP
+learnable curvature,1.0,0.75,c_init,test AP
+learnable curvature,2.0,0.7,c_init,test AP
+learnable curvature,5.0,0.7,c_init,test AP

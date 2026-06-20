@@ -1,0 +1,11 @@
+series,x,y,x_label,y_label
+cinit_fixed_0p1,1.0,0.5,epoch,validation ROC-AUC
+cinit_learnable_0p1,1.0,0.55,epoch,validation ROC-AUC
+cinit_fixed_0p5,1.0,0.5,epoch,validation ROC-AUC
+cinit_learnable_0p5,1.0,1.0,epoch,validation ROC-AUC
+cinit_fixed_1,1.0,0.9500000000000001,epoch,validation ROC-AUC
+cinit_learnable_1,1.0,0.85,epoch,validation ROC-AUC
+cinit_fixed_2,1.0,0.45,epoch,validation ROC-AUC
+cinit_learnable_2,1.0,0.39999999999999997,epoch,validation ROC-AUC
+cinit_fixed_5,1.0,0.55,epoch,validation ROC-AUC
+cinit_learnable_5,1.0,0.4,epoch,validation ROC-AUC

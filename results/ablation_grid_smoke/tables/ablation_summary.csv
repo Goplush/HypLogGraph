@@ -1,0 +1,5 @@
+group,best_run_id,best_test_ap,best_test_roc_auc,num_runs
+main,main_euclidean,0.75,0.875,3
+c_init,cinit_fixed_0p1,0.75,0.875,10
+dim,dim_32,0.8333333333333333,0.9583333333333334,4
+contamination,contam_0p1,1.0,1.0,5
